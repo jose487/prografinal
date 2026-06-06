@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat Seguro</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <h1>Chat Seguro</h1>
+      <p>Inicia sesión para enviar mensajes.</p>
+    </header>
+
+    <main class="main-content">
+      <section id="login-section" class="card visible">
+        <h2>Iniciar Sesión</h2>
+        <form id="login-form" class="form-grid">
+          <label>
+            Usuario
+            <input id="username" type="text" placeholder="Usuario" required />
+          </label>
+          <label>
+            Contraseña
+            <input id="password" type="password" placeholder="Contraseña" required />
+          </label>
+          <button id="login-button" type="submit" class="button-primary">Iniciar Sesión</button>
+        </form>
+        <div id="login-message" class="message"></div>
+      </section>
+
+      <section id="chat-section" class="card hidden">
+        <div class="chat-header">
+          <div>
+            <h2>Enviar Mensaje</h2>
+            <p id="chat-user">Usuario: <span id="logged-user"></span></p>
+          </div>
+          <button id="logout-button" class="button-secondary">Cerrar Sesión</button>
+        </div>
+
+        <form id="message-form" class="message-form">
+          <textarea id="message-input" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+          <button type="submit" class="button-primary">Enviar Mensaje</button>
+        </form>
+        <div id="message-feedback" class="message"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
